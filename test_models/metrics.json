@@ -1,0 +1,53 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "confusion_matrix": [
+    [
+      150,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      150,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      150,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      150,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      150
+    ]
+  ],
+  "labels": [
+    "BENIGN",
+    "BRUTE_FORCE",
+    "DOS",
+    "PORT_SCAN",
+    "SUSPICIOUS_TRAFFIC"
+  ],
+  "training_samples": 3000,
+  "dataset_type": "local_synthetic",
+  "warning": "Synthetic dataset metrics do not represent real-world cybersecurity performance."
+}

@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.env
+node_modules/
+dist/
+*.db
+models/*.joblib
+reports/*.csv
+
